@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="Author" content="Daniel Cabello Llamas">
+    <title>Casas | Harry Potter🪄</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="icon" type="image/png" href="../img/harry-potter.png">
+</head>
+<body>
+    <header>
+        <h1>Enciclopedia de Harry Potter</h1>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Pagina Principal</a></li>
+                <li><a href="Sobre mi.html">Sobre mi</a></li>
+                <li><a href="Personajes.html">Personajes</a></li>
+                <li><a href="casas.html">Casas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Las Casas de Hogwarts</h1>
+        <h2>¿Con cual te quedas?</h2>
+
+        <div class="casas-grid">
+
+            <div class="tarjeta-casa gryffindor">
+                <div class="icono-casa">🦁</div>
+                <h2>Gryffindor</h2>
+                <p class="lema">"Donde residen los valientes de corazón"</p>
+                <div class="info-casa">
+                    <div class="dato">
+                        <span class="titulo-dato">Fundador</span>
+                        <span class="texto-dato">Godric Gryffindor</span>
+                    </div>
+                    <div class="dato">
+                        <span class="titulo-dato">Colores</span>
+                        <span class="texto-dato">Rojo y Dorado</span>
+                    </div>
+                    <div class="dato">
+                        <span class="titulo-dato">Animal</span>
+                        <span class="texto-dato">Leon</span>
+                    </div>
+                    <div class="dato">
+                        <span class="titulo-dato">Valores</span>
+                        <span class="texto-dato">Valentía, Coraje, Nobleza</span>
+                    </div>
+                </div>
+                <p class="descripcion-casa">La casa de los valientes. Sus alumnos destacan por el coraje y las ganas de hacer lo correcto aunque sea dificil. El fantasma es Nick Casi Decapitado.</p>
+            </div>
+
+            <div class="tarjeta-casa slytherin">
+                <div class="icono-casa">🐍</div>
+                <h2>Slytherin</h2>
+                <p class="lema">"Aquellos que usaran cualquier medio para llegar a sus fines"</p>
+                <div class="info-casa">
+                    <div class="dato">
+                        <span class="titulo-dato">Fundador</span>
+                        <span class="texto-dato">Salazar Slytherin</span>
+                    </div>
+                    <div class="dato">
+                        <span class="titulo-dato">Colores</span>
+                        <span class="texto-dato">Verde y Plata</span>
+                    </div>
+                    <div class="dato">
+                        <span class="titulo-dato">Animal</span>
+                        <span class="texto-dato">Serpiente</span>
+                    </div>
+                    <div class="dato">
+                        <span class="titulo-dato">Valores</span>
+                        <span class="texto-dato">Ambición, Astucia, Ingenio</span>
+                    </div>
+                </div>
+                <p class="descripcion-casa">Los mas ambiciosos de Hogwarts. Saben lo que quieren y van a por ello. Tienen mala fama pero no todos son malos. El fantasma es el Barón Sanguinario.</p>
+            </div>
+
+            <div class="tarjeta-casa ravenclaw">
+                <div class="icono-casa">🦅</div>
+                <h2>Ravenclaw</h2>
+                <p class="lema">"El ingenio más allá de la medida es el mayor tesoro del hombre"</p>
+                <div class="info-casa">
+                    <div class="dato">
+                        <span class="titulo-dato">Fundador</span>
+                        <span class="texto-dato">Rowena Ravenclaw</span>
+                    </div>
+                    <div class="dato">
+                        <span class="titulo-dato">Colores</span>
+                        <span class="texto-dato">Azul y Bronce</span>
+                    </div>
+                    <div class="dato">
+                        <span class="titulo-dato">Animal</span>
+                        <span class="texto-dato">Aguila</span>
+                    </div>
+                    <div class="dato">
+                        <span class="titulo-dato">Valores</span>
+                        <span class="texto-dato">Inteligencia, Sabiduria, Creatividad</span>
+                    </div>
+                </div>
+                <p class="descripcion-casa">Los mas listos del colegio. Les encanta aprender y siempre van un paso por delante. El fantasma es la Dama Gris.</p>
+            </div>
+
+            <div class="tarjeta-casa hufflepuff">
+                <div class="icono-casa">🦡</div>
+                <h2>Hufflepuff</h2>
+                <p class="lema">"Los que son leales, justos y trabajadores son bienvenidos"</p>
+                <div class="info-casa">
+                    <div class="dato">
+                        <span class="titulo-dato">Fundador</span>
+                        <span class="texto-dato">Helga Hufflepuff</span>
+                    </div>
+                    <div class="dato">
+                        <span class="titulo-dato">Colores</span>
+                        <span class="texto-dato">Amarillo y Negro</span>
+                    </div>
+                    <div class="dato">
+                        <span class="titulo-dato">Animal</span>
+                        <span class="texto-dato">Tejon</span>
+                    </div>
+                    <div class="dato">
+                        <span class="titulo-dato">Valores</span>
+                        <span class="texto-dato">Lealtad, Paciencia, Justicia</span>
+                    </div>
+                </div>
+                <p class="descripcion-casa">Los mas buena gente de todos. Quizas no tengan tanta fama como los demas pero son los mas leales. El fantasma es la Monja Gorda.</p>
+            </div>
+
+        </div>
+
+        <section class="seccion-api">
+            <h2>Personajes de cada casa</h2>
+            <div class="botones-casa">
+                <button class="boton-casa boton-gryffindor" id="boton-gryffindor">Gryffindor</button>
+                <button class="boton-casa boton-slytherin" id="boton-slytherin">Slytherin</button>
+                <button class="boton-casa boton-ravenclaw" id="boton-ravenclaw">Ravenclaw</button>
+                <button class="boton-casa boton-hufflepuff" id="boton-hufflepuff">Hufflepuff</button>
+            </div>
+            <div id="resultado-personajes" class="resultado-personajes"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>El Archivo de Hogwarts &copy; 2026 | Daniel Cabello Llamas | Desarrollo de Aplicaciones Web</p>
+    </footer>
+
+    <script src="../js/javascript.js"></script>
+</body>
+</html>
